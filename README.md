@@ -1,8 +1,19 @@
-# @wellorbetter/dsh-product-delivery-workflow
+<h1 align="center">Product Delivery Workflow</h1>
 
-English | [中文](README.zh.md)
+<p align="center">
+  <a href="README.md">English</a>&nbsp;|&nbsp;<a href="README.zh.md">中文</a>
+</p>
 
-A **product delivery workflow plugin** for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH): a complete product-to-release pipeline — research → PRD → OpenSpec architecture → parallel multi-agent implementation → review loops → tests → memory & evolution → release audit — with **loop closure**, built to autonomously deliver high-quality results on long, hard tasks. Kick it off before you sleep; wake up to the final report.
+<p align="center">
+  <a href="https://github.com/wellorbetter/dsh-product-delivery-workflow/blob/main/LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a>
+  <a href="https://github.com/deepseek-ai/deepseek-harness"><img alt="For DeepSeek Harness" src="https://img.shields.io/badge/For-DeepSeek%20Harness-8257D0.svg?style=flat-square"></a>
+  <a href="https://github.com/topics/dsh-plugin"><img alt="dsh-plugin" src="https://img.shields.io/badge/topic-dsh--plugin-0969da.svg?style=flat-square"></a>
+</p>
+
+<p align="center">
+  <strong>A product delivery workflow plugin for DeepSeek Harness: a full product-to-release pipeline with loop closure, built for high-quality autonomous completion of long, hard tasks.</strong><br>
+  <em>Kick it off before you sleep; wake up to the final report.</em>
+</p>
 
 ## What this plugin provides
 
@@ -23,7 +34,7 @@ Installing this bundle adds **one workflow skill + nine role-agent skills** to e
 
 ## The workflow in one picture
 
-```
+```text
 Brief → Research → Product Decision → PRD → OpenSpec Architecture
       → Parallel Implementation (one bounded agent per task)
       → Independent Review Loop (correctness / architecture / performance)

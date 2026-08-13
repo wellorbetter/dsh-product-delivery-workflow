@@ -1,8 +1,19 @@
-# @wellorbetter/dsh-product-delivery-workflow
+<h1 align="center">产品交付工作流</h1>
 
-[English](README.md) | 中文
+<p align="center">
+  <a href="README.md">English</a>&nbsp;|&nbsp;<a href="README.zh.md">中文</a>
+</p>
 
-面向 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（DSH）的**产品交付工作流插件**：一条从产品到发布的全流程流水线——调研 → PRD → OpenSpec 架构 → 多智能体并行实现 → 评审循环 → 测试 → 记忆与进化 → 发布审计——并且**自带闭环**，专为高质量自主完成长难任务设计。睡前启动，醒来收货。
+<p align="center">
+  <a href="https://github.com/wellorbetter/dsh-product-delivery-workflow/blob/main/LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square"></a>
+  <a href="https://github.com/deepseek-ai/deepseek-harness"><img alt="For DeepSeek Harness" src="https://img.shields.io/badge/For-DeepSeek%20Harness-8257D0.svg?style=flat-square"></a>
+  <a href="https://github.com/topics/dsh-plugin"><img alt="dsh-plugin" src="https://img.shields.io/badge/topic-dsh--plugin-0969da.svg?style=flat-square"></a>
+</p>
+
+<p align="center">
+  <strong>面向 DeepSeek Harness 的产品交付工作流插件：一条从产品到发布的全流程流水线，自带闭环，专为高质量自主完成长难任务设计。</strong><br>
+  <em>睡前启动，醒来收货。</em>
+</p>
 
 ## 插件提供了什么
 
@@ -23,7 +34,7 @@
 
 ## 工作流一览
 
-```
+```text
 需求 → 调研 → 产品决策 → PRD → OpenSpec 架构
       → 并行实现（每个任务一个有界智能体）
       → 独立评审循环（正确性 / 架构 / 性能）
