@@ -12,7 +12,8 @@
 
 <p align="center">
   <strong>A product delivery workflow plugin for DeepSeek Harness: a full product-to-release pipeline with loop closure, built for high-quality autonomous completion of long, hard tasks.</strong><br>
-  <em>Kick it off before you sleep; wake up to the final report.</em>
+  <em>Kick it off before you sleep; wake up to the final report.</em><br>
+  <strong>100% AI-native</strong> — no human in the loop: autonomous research, architecture, implementation, review, testing, and release audit, end to end.
 </p>
 
 ## What this plugin provides
