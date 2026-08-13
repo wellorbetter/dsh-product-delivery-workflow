@@ -47,14 +47,14 @@ The loop is the point: every review finding routes back to the responsible worke
 Requires the `dsh` CLI ([install DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)).
 
 ```sh
-# from npm (the DS plugin platform)
-dsh plugin --profile web add @wellorbetter/dsh-product-delivery-workflow
+# from GitHub (recommended)
+dsh plugin --profile web add github:wellorbetter/dsh-product-delivery-workflow
 
 # or from a local checkout
 dsh plugin --profile web add ./dsh-product-delivery-workflow
 ```
 
-Restart the profile (`dsh web` / `dsh --profile <name>`) after installing. The plugin is a [bundle](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/develop/basic/publish.md): it declares `dsh.bundle.patch`, so `dsh plugin` reconciles it into the profile's `dsh.profile.bundles` layer list automatically.
+Restart the profile (`dsh web` / `dsh --profile <name>`) after installing. The plugin is a [bundle](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/develop/basic/publish.md): it declares `dsh.bundle.patch`, so `dsh plugin` reconciles it into the profile's `dsh.profile.bundles` layer list automatically. It ships plain JavaScript (`lib/index.js`), so a GitHub install needs no build step or `allowBuilds` permission.
 
 ## Use
 

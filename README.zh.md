@@ -47,14 +47,14 @@
 需要 `dsh` CLI（[安装 DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)）。
 
 ```sh
-# 从 npm（DS 插件平台）
-dsh plugin --profile web add @wellorbetter/dsh-product-delivery-workflow
+# 从 GitHub（推荐）
+dsh plugin --profile web add github:wellorbetter/dsh-product-delivery-workflow
 
 # 或本地 checkout
 dsh plugin --profile web add ./dsh-product-delivery-workflow
 ```
 
-安装后重启目标 profile（`dsh web` / `dsh --profile <name>`）。本插件是 [bundle](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/develop/basic/publish.zh.md)：声明了 `dsh.bundle.patch`，`dsh plugin` 会自动把它对账进 profile 的 `dsh.profile.bundles` 层列表。
+安装后重启目标 profile（`dsh web` / `dsh --profile <name>`）。本插件是 [bundle](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/develop/basic/publish.zh.md)：声明了 `dsh.bundle.patch`，`dsh plugin` 会自动把它对账进 profile 的 `dsh.profile.bundles` 层列表。插件是纯 JavaScript（`lib/index.js`），GitHub 安装无需构建步骤、也无需 `allowBuilds` 授权。
 
 ## 使用
 
