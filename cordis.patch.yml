@@ -1,0 +1,9 @@
+# dsh-product-delivery-workflow bundle patch: mounts the packaged skill
+# provider into the host composition of a dsh profile. Installing this package
+# (`dsh plugin --profile <name> add @wellorbetter/dsh-product-delivery-workflow`)
+# makes the product-delivery workflow and its nine role-agent skills available
+# to every session of the profile through `ctx.skills` and the model-facing
+# `skill` tool, with no changes to the user's own skill roots.
+- insert:
+    - id: product-delivery-workflow
+      name: '@wellorbetter/dsh-product-delivery-workflow'

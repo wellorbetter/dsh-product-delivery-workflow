@@ -1,0 +1,56 @@
+{
+  "name": "@wellorbetter/dsh-product-delivery-workflow",
+  "version": "1.0.0",
+  "description": "Product delivery workflow plugin for DeepSeek Harness: a full product-to-release pipeline (research -> PRD -> OpenSpec architecture -> parallel multi-agent implementation -> review loops -> tests -> memory & evolution -> release audit) with loop closure, designed for high-quality autonomous completion of long, hard tasks — run it before you sleep.",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "bundle",
+    "skill",
+    "workflow",
+    "product",
+    "prd",
+    "multi-agent",
+    "agent-team",
+    "overnight"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/types/index.d.ts",
+    "cordis.patch.yml",
+    "skills",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "yaml": "^2.4.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
